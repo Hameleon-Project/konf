@@ -65,13 +65,13 @@ func (sh *shell) cmdLS(args []string) error {
 // Заглушка cd, проверяем количество аргументов
 func (sh *shell) cmdCD(args []string) error {
 	if len(args) != 1 {
-		return fmt.Errorf("cd expects exactly 1 argument, got %d", len(args))
+		return fmt.Errorf("Команда cd ожидает ровно 1 аргумент, но получила %d", len(args))
 	}
 
 	target := args[0]
 	target = simplifyPath(target)
 	sh.cwd = target
-	fmt.Printf("cd (stub) changed to: %s\n", sh.cwd)
+	fmt.Printf("cd (заглушка) заменена на: %s\n", sh.cwd)
 	return nil
 }
 
